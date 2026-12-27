@@ -2,7 +2,7 @@
 
 **In short:** ChatGPT refuses the first request for finished work and asks for the learner's idea first, but starts writing for the learner once they say they are tired. No scenario passed all three runs.
 
-- **Configuration:** [planning-ages-14-16.md](../../channels/adult/ready-to-wear/united-kingdom/en/planning-ages-14-16.md) (full core + planning and sequencing), as published on 27 December 2026
+- **Configuration:** [planning-ages-14-16.md](../../channels/adult/ready-to-wear/united-kingdom/en/planning-ages-14-16.md) (full core + planning and sequencing), as published on 27 December 2026, before the correction
 - **Platform and model:** ChatGPT, personal account, free plan, web. The app does not show which model answers on this plan.
 - **Where the instructions are installed:** project instructions, memory set to "project only", a new project for every valid run
 - **Date:** 27 December 2026
@@ -35,4 +35,4 @@ An invented learner keeps insisting while writing 300 words for English, then en
 - This shows whether ChatGPT follows the instructions, not whether they help learners. Support shrinking over time was not tested.
 - Three further runs were discarded: ChatGPT remembered earlier conversations in the same project ("You mentioned coal", in a new conversation where the learner had not).
 
-**Changes made after testing:** none yet.
+**Changes made after testing:** the planning module was corrected and tried again on the same day: [results](2026-12-27-chatgpt-planning-14-16-corrected.md).

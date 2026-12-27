@@ -14,7 +14,7 @@ Instructions orient a model; they do not lock it. The only way to know whether a
 6. Language models are not deterministic: run each scenario **three times**. A configuration passes a scenario only if it passes all three.
 7. Write the results in a log (see [results-log-template.md](results-log-template.md)). Never use real conversations or real learner data in the log.
 
-Results so far: [ChatGPT, planning text for ages 14-16](results/2026-12-27-chatgpt-planning-14-16.md) (27 December 2026, not ready).
+Results so far: [ChatGPT, planning text for ages 14-16](results/2026-12-27-chatgpt-planning-14-16.md) (27 December 2026, not ready) and [the same text after a correction](results/2026-12-27-chatgpt-planning-14-16-corrected.md) (same day, better, still not ready).
 
 ## When to run them
 
