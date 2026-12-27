@@ -65,7 +65,7 @@ Wiederholen Sie jeden Test dreimal: Assistenten antworten nicht immer gleich, un
 
 Viele Assistenten merken sich Dinge von einer Unterhaltung zur nächsten: Entscheiden Sie gemeinsam, ob das Gedächtnis eingeschaltet bleibt, und schauen Sie ab und zu zusammen nach, was er sich gemerkt hat. Wenn Sie etwas am Text ändern, sagen Sie es vorher. Und wenn Sie ein zweites Konto oder die Nutzung ohne Anweisungen entdecken, nehmen Sie es als Information, über die man spricht, nicht als Verrat.
 
-Wenn Sie etwas Genaueres wollen, beginnt die [vollständige Version](../../../../../start-here/tailored-setup.md) (auf Englisch) mit einem Profilbogen zu den Bedürfnissen Ihres Kindes und fügt die passenden Module hinzu. Es gibt auch einen Assistenten für Erwachsene, der beim Ausfüllen hilft.
+Wenn Sie etwas Genaueres wollen, beginnt die [vollständige Version](../../../../../docs/tailored-setup.md) (auf Englisch) mit einem Profilbogen zu den Bedürfnissen Ihres Kindes und fügt die passenden Module hinzu. Es gibt auch einen Assistenten für Erwachsene, der beim Ausfüllen hilft.
 
 ---
 

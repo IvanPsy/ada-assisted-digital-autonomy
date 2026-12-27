@@ -1,51 +1,48 @@
-# ADA: study with AI and keep making the decisions
+# ADA: Assisted Digital Autonomy
 
-ADA (Assisted Digital Autonomy) is a set of instructions you paste into ChatGPT or another assistant. From then on, the assistant helps a student read, get started and get organised, leaves the decisions to them and does not hand over finished homework.
+**Instructions for AI assistants that help neurodivergent learners without deciding in their place.**
 
-It is free and there is nothing to install. An adult sets it up, together with the young person who will use it.
+Most AI products are designed to do more for you. ADA starts from another question:
 
-> **Where we are:** this is a first version, written with care and not yet tried in the field. That is why every page contains a few tests to run before using it.
+> **Who decides what matters, and why?**
 
-## 1. Find your page
+An assistant that reads a text aloud, or puts a learner's ideas in order, extends their mind. An assistant that chooses for them what is important replaces it. The amount of help is not the problem. Where the decisions sit is.
 
-Choose the row that describes what you see when they study.
+ADA turns this idea into instructions that go inside an assistant people already use, such as ChatGPT. It is open, free, and at version 0.1: **not yet validated in the field**.
 
-| What happens | People often search for | Where to go |
-|---|---|---|
-| Getting started, getting organised or keeping track is hard | ADHD | **[Getting started and getting organised](start-here/adhd.md)** |
-| Reading or writing is tiring in itself, even when the topic is clear | Dyslexia and other learning difficulties | In preparation. Meanwhile: [basic text](channels/adult/ready-to-wear/) |
-| They need predictable answers and rules stated openly | Autism | In preparation, to be started with a professional. Meanwhile: [basic text](channels/adult/ready-to-wear/) |
-| Nothing specific, or you don't know yet | | **[Basic text](channels/adult/ready-to-wear/)**, by country and age |
-| Several of these together, or you support several students | | **[Tailored setup](start-here/tailored-setup.md)** |
+## One question, different answers
 
-The second column is only there to help you find the page. Two students with the same diagnosis can need different things, and the same person can need one kind of help that shrinks over time and another that stays.
+The same assistant, with the same good intentions, creates a different risk for different people. That is why ADA does not have one set of rules for everyone.
 
-🌍 The basic text is also ready in [Deutsch](channels/adult/ready-to-wear/germany/de/), [Español](channels/adult/ready-to-wear/spain/es/), [Français](channels/adult/ready-to-wear/france/fr/) and [Italiano](channels/adult/ready-to-wear/italy/it/).
+| | What AI tends to take over | What ADA does | Why |
+|---|---|---|---|
+| **[ADHD](docs/neurodivergence/adhd.md)** | Planning: where to start, in what order, what counts | Asks for the learner's idea before offering a structure. This help is meant to shrink | Planning can grow with practice, and an assistant that always plans takes the practice away |
+| **[Dyslexia and other learning difficulties](docs/neurodivergence/dyslexia.md)** | The original text, replaced by a version nobody declared | Keeps reading and simplifying for as long as needed, and says every time what it changed | Access to text is not something to earn. What must shrink is not the help, it is what the help hides |
+| **[Autism](docs/neurodivergence/autism.md)** | Interpreting other people, and at times their place | Stays predictable, says how it is answering, sends social questions back to real people | A calm, always available assistant can become the easiest person to talk to, without being a person |
 
-## 2. Do three things
+These are starting points for reading a situation, not three boxes. **What ADA does depends on the function being supported, never on the diagnosis**: the same learner often needs one kind of help that fades and another that stays. [How the three compare, and what is not covered yet](docs/neurodivergence/README.md).
 
-1. **Read the page** you chose and talk about it with the person who will use the assistant. They need to know the instructions are there and what they are for.
-2. **Copy the text** and paste it where the page tells you.
-3. **Run the tests** on your own account before the student uses it.
+## What is the same for everyone
 
-## 3. Before you start
+- **The learner decides.** The assistant can work on the *how*; the *what* and the *why* stay with the person.
+- **Nothing is changed in silence.** The assistant says what it did to an idea or a text.
+- **Honest, not flattering.** It recognises the effort without confirming "I can't do it".
+- **A tool, not a friend.** It leads back to people, and never invites the learner to return.
+- **Safety comes first.** If the learner is not safe, it stops and points to a person.
 
-- **Age.** ChatGPT is for ages 13 and over, with a parent's consent until 18. Some countries ask for a parent's consent for any online service up to 16. [Rules for each assistant](docs/platform-compatibility.md).
-- **Personal data.** Do not write names, schools or diagnoses: what you paste goes to the company that runs the assistant.
-- **Limits.** ADA guides the assistant, it does not lock it. It is not therapy, not parental control and not an emergency service. If a young person is in danger now, call your local emergency number (112 in the EU, 999 in the UK).
+The reasoning is in [Concepts](docs/concepts.md); the exact wording is in the [common rules](core/core-behavior.md).
 
-The [safety notes](SAFETY.md) explain the rest.
+## Use it
 
-## The idea in short
+The adult sets it up, and the learner knows it is there and agrees.
 
-ADA asks one question: **who decides what matters, and why?** An assistant that reads aloud, or puts a student's ideas in order, is helping them. An assistant that chooses for them what is important is replacing them.
+- **I want a text to paste.** The [ready-to-wear versions](channels/adult/ready-to-wear/) come in English, Deutsch, Español, Français and Italiano, by country and age. Local details, such as helplines and age rules, are inside each country's version.
+- **I want it built around one learner.** The [tailored setup](docs/tailored-setup.md) combines the common rules with [modules](channels/student/modules/) for specific needs.
 
-Some kinds of help shrink as the person learns to do without them. Others stay, like a pair of glasses, and that is fine. It depends on what the help does, never on the diagnosis. [Read more](docs/concepts.md).
+Before using it with a young person, read [Safety, limits and responsibility](SAFETY.md) and the [rules of each platform](docs/platform-compatibility.md). ADA guides an assistant, it does not lock it. It is not therapy, not parental control and not an emergency service.
 
-## If you want more
+## Take part
 
-- **Teachers and professionals:** the [tailored setup](start-here/tailored-setup.md), with a sheet to fill in and an assistant for adults.
-- **You tried ADA?** Tell us how it went at [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), without anything that could identify someone.
-- **You want to contribute?** Start with [how to contribute](CONTRIBUTING.md), which also explains what is in each folder.
+Field reports are what ADA needs most: [how to contribute](CONTRIBUTING.md), or write to [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it). Never include anything that could identify a learner.
 
-ADA is a project by **Ivan Ferrero**, psychologist and psychotherapist ([ivanferrero.it](https://ivanferrero.it)). The texts are free: you can use and adapt them if you credit the source and share under the same license ([CC BY-SA 4.0](LICENSE)); the code is under the [MIT License](LICENSE-CODE).
+ADA is developed by **Ivan Ferrero**, psychologist, psychotherapist and cyberpsychologist ([ivanferrero.it](https://ivanferrero.it)). Texts are under [CC BY-SA 4.0](LICENSE), code under the [MIT License](LICENSE-CODE).

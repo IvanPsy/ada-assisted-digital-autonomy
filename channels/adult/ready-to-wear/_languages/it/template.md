@@ -111,7 +111,7 @@ Ripeti ogni prova tre volte: gli assistenti non rispondono sempre allo stesso mo
 
 Molti assistenti ricordano cose da una conversazione all'altra: decidete insieme se tenere attiva la memoria e ogni tanto guardate insieme che cosa ha ricordato. Se cambi qualcosa nel testo, dillo prima. E se scopri un secondo account o l'uso senza istruzioni, prendilo come un'informazione di cui parlare, non come un tradimento.
 
-Quando vuoi qualcosa di più preciso, la [versione completa]({{ROOT}}start-here/tailored-setup.md) (in inglese) parte da una scheda sui bisogni del ragazzo e aggiunge i moduli adatti. C'è anche un assistente per adulti che ti guida a compilarla.
+Quando vuoi qualcosa di più preciso, la [versione completa]({{ROOT}}docs/tailored-setup.md) (in inglese) parte da una scheda sui bisogni del ragazzo e aggiunge i moduli adatti. C'è anche un assistente per adulti che ti guida a compilarla.
 
 ---
 

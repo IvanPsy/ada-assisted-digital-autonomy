@@ -22,15 +22,14 @@ Neurodivergent people, including young adults who grew up with these tools; supp
 
 | Folder | What it contains |
 |---|---|
-| [`start-here/`](start-here/) | The pages for parents and teachers: one per profile, with the text already assembled, and the tailored setup |
 | [`core/`](core/) | The rules every configuration shares |
 | [`channels/adult/`](channels/adult/) | The co-pilot for adults, its templates and the [ready-to-wear versions](channels/adult/ready-to-wear/) by country |
 | [`channels/student/`](channels/student/) | The modules, one per functional need |
-| [`profile/`](profile/) | The sheet describing what a learner needs, plus a fictional example. Not to be confused with the profile pages in `start-here/` |
+| [`profile/`](profile/) | The sheet describing what a learner needs, plus a fictional example |
 | [`tests/`](tests/) | Conversation scenarios with expected behavior |
-| [`docs/`](docs/) | Concepts, installation, platform compatibility, the study agreement |
+| [`docs/`](docs/) | Concepts, [ADA and neurodivergence](docs/neurodivergence/README.md), tailored setup, installation, platform compatibility, the study agreement |
 
-A **profile page** (for example [ADHD](start-here/adhd.md)) is a recipe: it combines the core with existing modules and adds no rules of its own. The diagnosis is in the title only so that people can find the page. It is generated from [`start-here/_profiles/`](start-here/_profiles/) by `tools/ready_to_wear.py`: edit the source, then run `build`.
+The pages in [`docs/neurodivergence/`](docs/neurodivergence/README.md) explain **why ADA makes certain choices**, and how they change from one neurodivergence to another. They are not guides to a condition and not advice for parents. They contain no rules of their own, which belong in modules, and no helplines or national rules, which belong in the [country files](channels/adult/ready-to-wear/).
 
 ## Rules for any change
 

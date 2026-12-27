@@ -22,13 +22,11 @@ A German-speaking family living in France uses france/de/: German words, French
 numbers. Adding that pairing is one JSON block in france/_country.md, no new
 translation.
 
-Profile pages (start-here/) are built here too. A profile is a recipe: the full
-ready-to-wear text plus the rules of one or more modules, copied word for word.
+A language can also have variants: the full text plus the rules of one or more
+modules, copied word for word.
 
-    start-here/
-      _profiles/<name>.md             the page around the texts, and which modules
-      <name>.md                       GENERATED: the page, with one assembled text
-                                      per country and age band
+      _languages/<lang>/with-*.md     which modules, where they go, and the page body
+      <country>/<lang>/<prefix>*.md   GENERATED: one file per age band
 
     python3 tools/ready_to_wear.py build        regenerate every generated file
     python3 tools/ready_to_wear.py check        what CI runs (default)
@@ -44,7 +42,7 @@ ready-to-wear text plus the rules of one or more modules, copied word for word.
   - a {{PLACEHOLDER}} was left unfilled, or a country asks for a language that
     has no template;
   - the table of countries in the ready-to-wear README is out of date;
-  - a profile page is out of step with the core translation, a module or a country.
+  - a variant is out of step with the translation, a module or a country.
 
 Standard library only. Released under the MIT License (LICENSE-CODE).
 """
@@ -60,8 +58,6 @@ RTW = ROOT / "channels" / "adult" / "ready-to-wear"
 LANGS = RTW / "_languages"
 INDEX = RTW / "README.md"
 MODULES = ROOT / "channels" / "student" / "modules"
-START = ROOT / "start-here"
-PROFILES = START / "_profiles"
 
 # From <country>/<lang>/file.md back to the repository root.
 TO_ROOT = "../../../../../"
@@ -70,10 +66,9 @@ META_RE = re.compile(r"<!--\s*ready-to-wear\s*(.*?)-->", re.S)
 COUNTRY_META_RE = re.compile(r"<!--\s*country\s*(.*?)-->", re.S)
 JSON_BLOCK = r"<!--\s*{name}\s*-->\s*```json\s*(.*?)```"
 LANG_BLOCK_RE = re.compile(r"<!--\s*language:\s*([a-z]{2,3})\s*-->\s*```json\s*(.*?)```", re.S)
-PROFILE_META_RE = re.compile(r"<!--\s*profile\s*(.*?)-->", re.S)
+VARIANT_META_RE = re.compile(r"<!--\s*variant\s*(.*?)-->", re.S)
 RULES_RE = re.compile(r"## Rules block.*?```text\n(.*?)```", re.S)
 SUMMARY_RE = re.compile(r"## Summary line.*?```text\n(.*?)```", re.S)
-PAGE_MARK = "<!-- page -->"
 GUIDE_MARK = "<!-- guide -->"
 BODY_MARK = "<!-- body -->"
 LIMIT_RE = re.compile(r"<!--\s*limit:\s*(\d+)\s*-->\s*```text\n(.*?)```", re.S)
@@ -225,18 +220,19 @@ def generate():
                     check_limits(f"{label}/{path.name}", text, lang["meta"], errors)
             outputs.update(texts)
             for band, values in zip(lang["bands"], band_values):
+                path = country / code / band["file"]
                 band_files.append({
                     "language": code,
-                    "country": cmeta.get("name", country.name),
-                    "title": values.get("TITLE", band["band"]),
+                    "path": path,
+                    "values": values,
                     "fill_line": lang["meta"].get("fill-line", ""),
-                    "text": texts[country / code / band["file"]],
+                    "text": texts[path],
                 })
             rows.append((cmeta.get("name", country.name), lang["meta"].get("language-name", code),
                          f"[{country.name}/{code}/]({country.name}/{code}/)", status))
-    pages, page_errors = generate_profiles(band_files)
-    outputs.update(pages)
-    return outputs, rows, errors + page_errors
+    variants, variant_errors = generate_variants(band_files)
+    outputs.update(variants)
+    return outputs, rows, errors + variant_errors
 
 
 def replace_once(text, old, new, label):
@@ -255,7 +251,7 @@ def module_blocks(name):
 
 
 def assemble(full, modules, recipe, fill_line, label):
-    """Full ready-to-wear text + modules = the text of a profile page."""
+    """Full ready-to-wear text + modules = the text of a variant."""
     blocks = [module_blocks(name) for name in modules]
     values = recipe.get("module_values", {})
     rules = "\n\n".join(fill(rule, values) for rule, _ in blocks)
@@ -267,24 +263,23 @@ def assemble(full, modules, recipe, fill_line, label):
     return replace_once(text, recipe["summary_before"], f"{summary}\n\n{recipe['summary_before']}", label)
 
 
-def generate_profiles(band_files):
-    """Return ({path: text}, errors) for the profile pages in start-here/."""
+def generate_variants(band_files):
+    """Return ({path: text}, errors) for the texts that add modules to a band file."""
     outputs, errors = {}, []
-    for source in sorted(PROFILES.glob("*.md")):
+    for source in sorted(LANGS.glob("*/with-*.md")):
         raw = source.read_text(encoding="utf-8")
-        meta = parse_meta(PROFILE_META_RE, raw, source)
+        meta = parse_meta(VARIANT_META_RE, raw, source)
         recipe = json_block(raw, "assemble", source)
-        if PAGE_MARK not in raw:
-            raise ValueError(f"{source}: missing {PAGE_MARK}")
-        page = raw.split(PAGE_MARK, 1)[1].lstrip("\n")
+        if BODY_MARK not in raw:
+            raise ValueError(f"{source}: missing {BODY_MARK}")
+        body = raw.split(BODY_MARK, 1)[1].lstrip("\n")
         modules = [m.strip() for m in meta["modules"].split(",")]
         limit = int(meta["limit"])
-        sections = []
         for band_file in band_files:
-            if band_file["language"] != meta["language"]:
+            if band_file["language"] != source.parent.name:
                 continue
-            title = f"{band_file['country']}, {band_file['title']}"
-            label = f"start-here/{meta['output']} [{title}]"
+            path = band_file["path"].with_name(meta["file-prefix"] + band_file["path"].name)
+            label = str(path.relative_to(RTW))
             # The full version is the last paste-ready block of a band file.
             full = LIMIT_RE.findall(band_file["text"])[-1][1].rstrip("\n")
             text = assemble(full, modules, recipe, band_file["fill_line"], label)
@@ -292,14 +287,11 @@ def generate_profiles(band_files):
             print(f"  {label}: {n} chars, limit {limit}: {'ok' if n <= limit else 'TOO LONG'}")
             if n > limit:
                 errors.append(f"{label}: {n} chars, over the {limit} limit")
-            sections.append(f"<details>\n<summary><b>{title}</b></summary>\n\n```text\n{text}\n```\n\n</details>")
-        note = (f"<!-- GENERATED from _profiles/{source.name} by tools/ready_to_wear.py: "
-                "edit the source, not this file. -->\n\n")
-        text = note + fill(page, {"TEXTS": "\n\n".join(sections)})
-        left = sorted(set(PLACEHOLDER_RE.findall(text)))
-        if left:
-            errors.append(f"start-here/{meta['output']}: unfilled placeholders {left}")
-        outputs[START / meta["output"]] = text
+            page = fill(body, {**band_file["values"], "ASSEMBLED_TEXT": text})
+            left = sorted(set(PLACEHOLDER_RE.findall(page)))
+            if left:
+                errors.append(f"{label}: unfilled placeholders {left}")
+            outputs[path] = page
     return outputs, errors
 
 
@@ -351,7 +343,7 @@ def run(mode: str) -> int:
         for e in errors:
             print(" - " + e)
         return 1
-    print("\nAll ready-to-wear versions and profile pages are in step with the core and with their sources.")
+    print("\nAll ready-to-wear versions are in step with the core and with their sources.")
     return 0
 
 

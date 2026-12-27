@@ -111,7 +111,7 @@ Repite cada prueba tres veces: los asistentes no responden siempre igual, y una 
 
 Muchos asistentes recuerdan cosas de una conversación a otra: decidid juntos si mantener activada la memoria y mirad juntos de vez en cuando qué ha recordado. Si cambias algo del texto, dilo antes. Y si descubres una segunda cuenta o el uso sin instrucciones, tómalo como una información de la que hablar, no como una traición.
 
-Cuando quieras algo más preciso, la [versión completa]({{ROOT}}start-here/tailored-setup.md) (en inglés) parte de una ficha sobre las necesidades de quien estudia y añade los módulos adecuados. También hay un asistente para adultos que te guía para rellenarla.
+Cuando quieras algo más preciso, la [versión completa]({{ROOT}}docs/tailored-setup.md) (en inglés) parte de una ficha sobre las necesidades de quien estudia y añade los módulos adecuados. También hay un asistente para adultos que te guía para rellenarla.
 
 ---
 

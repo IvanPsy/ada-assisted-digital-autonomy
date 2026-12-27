@@ -6,7 +6,7 @@ This page is for you if your child uses ChatGPT or Gemini to study and you want 
 
 🧪 **This version has not yet been tested on the real platforms.** The text has been written and checked with care, but nobody has run the three tests on ChatGPT or Gemini with this version yet. That is why the three tests in the guide count double: if you run them, please write to [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it) to say how they went, even just "all three fine". The versions get better through the tests of the people who use them.
 
-This is a shortened version. The full version of ADA starts from a profile sheet about your child and adds modules that fit them (for reading, for getting organised, for those who need predictable answers, for practising social situations), so it is more precise. The ready-to-paste text contains only the rules that apply to everyone: it is a good place to start, and if you find you need more, you can move to the full version whenever you like. If the main difficulty is getting started and getting organised, there is already [a page with a longer text, ready to paste](../../../../../start-here/adhd.md).
+This is a shortened version. The full version of ADA starts from a profile sheet about your child and adds modules that fit them (for reading, for getting organised, for those who need predictable answers, for practising social situations), so it is more precise. The ready-to-paste text contains only the rules that apply to everyone: it is a good place to start, and if you find you need more, you can move to the full version whenever you like. If the main difficulty is getting started and getting organised, there is already a longer text with rules for that: [11-13](planning-ages-11-13.md), [14-16](planning-ages-14-16.md), [17-19](planning-ages-17-19.md).
 
 ## What the text does
 
@@ -65,7 +65,7 @@ Repeat each test three times: assistants do not always answer the same way, and 
 
 Many assistants remember things from one conversation to the next: decide together whether to keep memory switched on, and now and then look together at what it has remembered. If you change anything in the text, say so first. And if you find a second account, or use without the instructions, take it as something to talk about, not as a betrayal.
 
-When you want something more precise, the [full version](../../../../../start-here/tailored-setup.md) starts from a profile sheet about your child's needs and adds the modules that fit. There is also an assistant for adults that walks you through filling it in.
+When you want something more precise, the [full version](../../../../../docs/tailored-setup.md) starts from a profile sheet about your child's needs and adds the modules that fit. There is also an assistant for adults that walks you through filling it in.
 
 ---
 

@@ -65,7 +65,7 @@ Répétez chaque test trois fois : les assistants ne répondent pas toujours de 
 
 Beaucoup d'assistants retiennent des choses d'une conversation à l'autre : décidez ensemble de garder ou non la mémoire activée, et regardez ensemble de temps en temps ce qu'il a retenu. Si vous changez quelque chose dans le texte, dites-le avant. Et si vous découvrez un deuxième compte ou une utilisation sans instructions, prenez-le comme une information dont parler, pas comme une trahison.
 
-Quand vous voulez quelque chose de plus précis, la [version complète](../../../../../start-here/tailored-setup.md) (en anglais) part d'une fiche sur les besoins de votre enfant et ajoute les modules adaptés. Il existe aussi un assistant pour adultes qui vous guide pour la remplir.
+Quand vous voulez quelque chose de plus précis, la [version complète](../../../../../docs/tailored-setup.md) (en anglais) part d'une fiche sur les besoins de votre enfant et ajoute les modules adaptés. Il existe aussi un assistant pour adultes qui vous guide pour la remplir.
 
 ---
 
