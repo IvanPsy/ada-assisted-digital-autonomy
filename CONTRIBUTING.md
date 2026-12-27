@@ -18,6 +18,20 @@ You do not need to be a developer. Most contributions here are text: a scenario,
 
 Neurodivergent people, including young adults who grew up with these tools; support teachers and special educators; speech and language therapists, psychologists, child neuropsychiatrists; researchers in HCI, learning sciences and disability studies; parents. If you are neurodivergent and want to review modules that concern you, say so in an issue: that review carries weight.
 
+## What is in each folder
+
+| Folder | What it contains |
+|---|---|
+| [`start-here/`](start-here/) | The pages for parents and teachers: one per profile, with the text already assembled, and the tailored setup |
+| [`core/`](core/) | The rules every configuration shares |
+| [`channels/adult/`](channels/adult/) | The co-pilot for adults, its templates and the [ready-to-wear versions](channels/adult/ready-to-wear/) by country |
+| [`channels/student/`](channels/student/) | The modules, one per functional need |
+| [`profile/`](profile/) | The sheet describing what a learner needs, plus a fictional example. Not to be confused with the profile pages in `start-here/` |
+| [`tests/`](tests/) | Conversation scenarios with expected behavior |
+| [`docs/`](docs/) | Concepts, installation, platform compatibility, the study agreement |
+
+A **profile page** (for example [ADHD](start-here/adhd.md)) is a recipe: it combines the core with existing modules and adds no rules of its own. The diagnosis is in the title only so that people can find the page. It is generated from [`start-here/_profiles/`](start-here/_profiles/) by `tools/ready_to_wear.py`: edit the source, then run `build`.
+
 ## Rules for any change
 
 - **Consistency with [docs/concepts.md](docs/concepts.md).** In particular: epistemic ownership as the pivot, the two signatures of support, connect don't substitute, no retention mechanics. Changes that alter these principles are proposals to change the framework itself: open an issue for discussion first.

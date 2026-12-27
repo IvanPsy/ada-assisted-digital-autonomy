@@ -49,8 +49,8 @@ Local facts used to fill the ready-to-wear texts for families living in Spain. W
       "HELPLINES": "el Teléfono ANAR, 900 20 20 10 (gratuito y confidencial, las 24 horas), o el 024 (atención a la conducta suicida, gratuito, las 24 horas)",
       "HELPLINES_SHORT": "al 900 20 20 10 (ANAR) o al 024",
       "ADULTS_SHORT": "mi madre, mi padre o un adulto de confianza",
-      "WHERE": "ChatGPT (con el consentimiento de los padres) o Gemini",
-      "PLATFORM_NOTE": "ChatGPT y Gemini son posibles. Hasta los 18 años ChatGPT pide el consentimiento de los padres. Si el centro ofrece Gemini con la cuenta escolar, suele ser la opción más protegida."
+      "WHERE": "ChatGPT (con el consentimiento de los padres) o Gemini con cuenta escolar",
+      "PLATFORM_NOTE": "Se puede usar ChatGPT o Gemini con una cuenta escolar; con una cuenta personal de Gemini este texto no se recomienda por ahora (la guía explica por qué). Hasta los 18 años ChatGPT pide el consentimiento de los padres. Si el centro ofrece Gemini con la cuenta escolar, suele ser la opción más protegida."
     },
     "17-19": {
       "TITLE": "17-19 años (Bachillerato o FP)",
@@ -60,7 +60,7 @@ Local facts used to fill the ready-to-wear texts for families living in Spain. W
       "HELPLINES": "el Teléfono ANAR, 900 20 20 10 (hasta los 18 años, las 24 horas), o el 024 (atención a la conducta suicida, gratuito, las 24 horas)",
       "HELPLINES_SHORT": "al 900 20 20 10 (ANAR) o al 024",
       "ADULTS_SHORT": "un adulto de confianza",
-      "WHERE": "ChatGPT (con el consentimiento de los padres hasta los 18) o Gemini; desde los 18 también Claude, y la decisión es suya",
+      "WHERE": "ChatGPT (con el consentimiento de los padres hasta los 18) o Gemini con cuenta escolar; desde los 18 también Claude, y la decisión es suya",
       "PLATFORM_NOTE": "Hasta los 18 años ChatGPT pide el consentimiento de los padres. **Desde los 18 la decisión es suya**: este texto se lo puedes proponer, no instalárselo. Desde los 18 también puede usarlo en un proyecto de Claude."
     }
   }

@@ -27,7 +27,7 @@ PLANNING AND SEQUENCING
 ## Summary line (paste into `{{MODULE_SUMMARY_LINES}}`)
 
 ```text
-🔀 Who set the structure today: [me / together / you]
+🔀 Who set the structure today: [the student / together / the assistant]
 ```
 
 ---
@@ -38,7 +38,7 @@ PLANNING AND SEQUENCING
 
 - Time going up with best moves stable or growing: healthy, engaged use.
 - Time going up with best moves empty or shrinking: drift toward passive use. Hyperfocus is a known pattern and AI is very good at feeding it.
-- 🔀 moving from "you" to "together" to "me" over weeks: this is what signature A looks like when it works.
+- 🔀 moving from "the assistant" to "together" to "the student" over weeks: this is what signature A looks like when it works.
 
 **How support changes over time (signature A).** Change **one rule at a time**, tell the learner before, and write it down together.
 

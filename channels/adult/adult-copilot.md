@@ -11,7 +11,7 @@ The co-pilot is the entry point of the repository. It helps the adult do four th
 
 ## How to install it
 
-Create a project, custom assistant or Gem **for yourself** (see [how to install](../../docs/how-to-install.md)) and paste the block below as its instructions. If the platform allows uploading reference files, also upload: `core/core-behavior.md`, the files in `channels/student/modules/`, the templates in `channels/adult/templates/`, and your filled-in profile sheet **after deleting the diagnosis line and anything identifying**. Adult-only platforms (for example Claude, which requires users to be 18+) are fine here, because the user is you.
+Create a project or custom assistant **for yourself** (see [how to install](../../docs/how-to-install.md)) and paste the block below as its instructions. If the platform allows uploading reference files, also upload: `core/core-behavior.md`, the files in `channels/student/modules/`, the templates in `channels/adult/templates/`, and your filled-in profile sheet **after deleting the diagnosis line and anything identifying**. Adult-only platforms (for example Claude, which requires users to be 18+) are fine here, because the user is you.
 
 ---
 

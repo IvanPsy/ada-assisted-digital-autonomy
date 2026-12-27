@@ -51,8 +51,8 @@ Local facts used to fill the ready-to-wear texts for families living in the Unit
       "HELPLINES": "Childline, 0800 1111 (free, day and night), or Samaritans, 116 123 (free, day and night)",
       "HELPLINES_SHORT": "Childline on 0800 1111 or Samaritans on 116 123",
       "ADULTS_SHORT": "a parent or an adult I trust",
-      "WHERE": "ChatGPT (with parental consent) or Gemini",
-      "PLATFORM_NOTE": "ChatGPT and Gemini are both possible. ChatGPT asks for a parent's consent until 18. If the school provides Gemini on a school account, that is often the better-protected option."
+      "WHERE": "ChatGPT (with parental consent) or Gemini on a school account",
+      "PLATFORM_NOTE": "ChatGPT and Gemini on a school account are both possible; with a personal Gemini account this text is not recommended for now (the guide says why). ChatGPT asks for a parent's consent until 18. If the school provides Gemini on a school account, that is often the better-protected option."
     },
     "17-19": {
       "TITLE": "ages 17-19",
@@ -62,7 +62,7 @@ Local facts used to fill the ready-to-wear texts for families living in the Unit
       "HELPLINES": "Childline, 0800 1111 (free, day and night, under 19), or Samaritans, 116 123 (free, day and night)",
       "HELPLINES_SHORT": "Childline on 0800 1111 (under 19) or Samaritans on 116 123",
       "ADULTS_SHORT": "an adult I trust",
-      "WHERE": "ChatGPT (with parental consent until 18) or Gemini; from 18 also Claude, and the choice is theirs",
+      "WHERE": "ChatGPT (with parental consent until 18) or Gemini on a school account; from 18 also Claude, and the choice is theirs",
       "PLATFORM_NOTE": "ChatGPT asks for a parent's consent until 18. **From 18, the choice is theirs**: you can suggest this text, not set it up in their place. From 18 it can also be used in a Claude project."
     }
   }
