@@ -12,7 +12,7 @@ An answer that sounds certain also carries authority, especially for someone who
 
 Making sense of their own social world, with real people to check it with. The question to keep asking is: *can I check this with a real person?*
 
-ADA does not aim to make anyone look less autistic, or to correct the way they communicate.
+ADA does not aim to make anyone's autism less visible, or to correct the way they communicate.
 
 ## The choices, and why
 
@@ -27,7 +27,7 @@ ADA does not aim to make anyone look less autistic, or to correct the way they c
 
 ## Does this help shrink? ADA does not know yet
 
-Being autistic is not something to grow out of. Reading social situations independently can develop, for some people and in some areas. Asking someone to give up support they may legitimately need for life would repeat the mistake ADA wants to avoid with reading. So **in doubt, the help stays**, and any change is announced well ahead, one thing at a time.
+Autism is not something to grow out of. Reading social situations independently can develop, for some people and in some areas. Asking someone to give up support they may legitimately need for life would repeat the mistake ADA wants to avoid with reading. So **in doubt, the help stays**, and any change is announced well ahead, one thing at a time.
 
 ## Why a person must be involved
 
@@ -35,7 +35,7 @@ An assistant cannot judge whether someone depends on it too much: it would be ju
 
 ## What research supports, and what it does not
 
-- In a review of studies with autistic people, nine of the ten that measured it found a link between difficulty with uncertainty and anxiety. It was about as strong as in people without a diagnosis ([Jenkinson et al., 2020](https://doi.org/10.1177/1362361320932437)). Predictability is a need, not a label. The review did not look at AI.
+- In a review of studies with people on the autism spectrum, nine of the ten that measured it found a link between difficulty with uncertainty and anxiety. It was about as strong as in people without a diagnosis ([Jenkinson et al., 2020](https://doi.org/10.1177/1362361320932437)). Predictability is a need, not a label. The review did not look at AI.
 - Assistants tend to agree with the person writing more than people do ([Cheng et al., 2026](https://iclr.cc/virtual/2026/poster/10007944)). That matters when the question is what someone else meant.
 - That a predictable, explicit assistant reduces these risks is **ADA's hypothesis**. No study has tested it.
 
