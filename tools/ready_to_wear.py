@@ -22,6 +22,12 @@ A German-speaking family living in France uses france/de/: German words, French
 numbers. Adding that pairing is one JSON block in france/_country.md, no new
 translation.
 
+A language can also have variants: the full text plus the rules of one or more
+modules, copied word for word.
+
+      _languages/<lang>/with-*.md     which modules, where they go, and the page body
+      <country>/<lang>/<prefix>*.md   GENERATED: one file per age band
+
     python3 tools/ready_to_wear.py build        regenerate every generated file
     python3 tools/ready_to_wear.py check        what CI runs (default)
     python3 tools/ready_to_wear.py fingerprint  print the current core fingerprint
@@ -35,7 +41,8 @@ translation.
   - a paste-ready block is longer than the box it is meant for;
   - a {{PLACEHOLDER}} was left unfilled, or a country asks for a language that
     has no template;
-  - the table of countries in the ready-to-wear README is out of date.
+  - the table of countries in the ready-to-wear README is out of date;
+  - a variant is out of step with the translation, a module or a country.
 
 Standard library only. Released under the MIT License (LICENSE-CODE).
 """
@@ -50,6 +57,7 @@ CORE = ROOT / "core" / "core-behavior.md"
 RTW = ROOT / "channels" / "adult" / "ready-to-wear"
 LANGS = RTW / "_languages"
 INDEX = RTW / "README.md"
+MODULES = ROOT / "channels" / "student" / "modules"
 
 # From <country>/<lang>/file.md back to the repository root.
 TO_ROOT = "../../../../../"
@@ -58,6 +66,9 @@ META_RE = re.compile(r"<!--\s*ready-to-wear\s*(.*?)-->", re.S)
 COUNTRY_META_RE = re.compile(r"<!--\s*country\s*(.*?)-->", re.S)
 JSON_BLOCK = r"<!--\s*{name}\s*-->\s*```json\s*(.*?)```"
 LANG_BLOCK_RE = re.compile(r"<!--\s*language:\s*([a-z]{2,3})\s*-->\s*```json\s*(.*?)```", re.S)
+VARIANT_META_RE = re.compile(r"<!--\s*variant\s*(.*?)-->", re.S)
+RULES_RE = re.compile(r"## Rules block.*?```text\n(.*?)```", re.S)
+SUMMARY_RE = re.compile(r"## Summary line.*?```text\n(.*?)```", re.S)
 GUIDE_MARK = "<!-- guide -->"
 BODY_MARK = "<!-- body -->"
 LIMIT_RE = re.compile(r"<!--\s*limit:\s*(\d+)\s*-->\s*```text\n(.*?)```", re.S)
@@ -162,7 +173,7 @@ def generate():
                 f"(template says {got}, core is now {fp}). Review {tpl.relative_to(ROOT)} "
                 f"against the core, then set core-fingerprint: {fp} and run build."
             )
-    outputs, rows = {}, []
+    outputs, rows, band_files = {}, [], []
     for cfile in sorted(RTW.glob("*/_country.md")):
         country = cfile.parent
         cmeta, offers = parse_country(cfile)
@@ -208,9 +219,80 @@ def generate():
                 if path.name != "README.md":
                     check_limits(f"{label}/{path.name}", text, lang["meta"], errors)
             outputs.update(texts)
+            for band, values in zip(lang["bands"], band_values):
+                path = country / code / band["file"]
+                band_files.append({
+                    "language": code,
+                    "path": path,
+                    "values": values,
+                    "fill_line": lang["meta"].get("fill-line", ""),
+                    "text": texts[path],
+                })
             rows.append((cmeta.get("name", country.name), lang["meta"].get("language-name", code),
                          f"[{country.name}/{code}/]({country.name}/{code}/)", status))
-    return outputs, rows, errors
+    variants, variant_errors = generate_variants(band_files)
+    outputs.update(variants)
+    return outputs, rows, errors + variant_errors
+
+
+def replace_once(text, old, new, label):
+    if text.count(old) != 1:
+        raise ValueError(f"{label}: expected exactly one '{old.strip()}', found {text.count(old)}")
+    return text.replace(old, new)
+
+
+def module_blocks(name):
+    path = MODULES / f"{name}.md"
+    raw = path.read_text(encoding="utf-8")
+    rules, summary = RULES_RE.search(raw), SUMMARY_RE.search(raw)
+    if not rules or not summary:
+        raise ValueError(f"{path}: needs a rules block and a summary line")
+    return rules.group(1).strip("\n"), summary.group(1).strip("\n")
+
+
+def assemble(full, modules, recipe, fill_line, label):
+    """Full ready-to-wear text + modules = the text of a variant."""
+    blocks = [module_blocks(name) for name in modules]
+    values = recipe.get("module_values", {})
+    rules = "\n\n".join(fill(rule, values) for rule, _ in blocks)
+    summary = "\n".join(line for _, line in blocks)
+    text = replace_once(full, fill_line, recipe["hard"], label)
+    # The band files leave this core sentence out because they carry no modules.
+    text = replace_once(text, recipe["tone_anchor"], recipe["tone_anchor"] + recipe["tone_rule"], label)
+    text = replace_once(text, recipe["modules_before"], f"{rules}\n\n{recipe['modules_before']}", label)
+    return replace_once(text, recipe["summary_before"], f"{summary}\n\n{recipe['summary_before']}", label)
+
+
+def generate_variants(band_files):
+    """Return ({path: text}, errors) for the texts that add modules to a band file."""
+    outputs, errors = {}, []
+    for source in sorted(LANGS.glob("*/with-*.md")):
+        raw = source.read_text(encoding="utf-8")
+        meta = parse_meta(VARIANT_META_RE, raw, source)
+        recipe = json_block(raw, "assemble", source)
+        if BODY_MARK not in raw:
+            raise ValueError(f"{source}: missing {BODY_MARK}")
+        body = raw.split(BODY_MARK, 1)[1].lstrip("\n")
+        modules = [m.strip() for m in meta["modules"].split(",")]
+        limit = int(meta["limit"])
+        for band_file in band_files:
+            if band_file["language"] != source.parent.name:
+                continue
+            path = band_file["path"].with_name(meta["file-prefix"] + band_file["path"].name)
+            label = str(path.relative_to(RTW))
+            # The full version is the last paste-ready block of a band file.
+            full = LIMIT_RE.findall(band_file["text"])[-1][1].rstrip("\n")
+            text = assemble(full, modules, recipe, band_file["fill_line"], label)
+            n = utf16_len(text)
+            print(f"  {label}: {n} chars, limit {limit}: {'ok' if n <= limit else 'TOO LONG'}")
+            if n > limit:
+                errors.append(f"{label}: {n} chars, over the {limit} limit")
+            page = fill(body, {**band_file["values"], "ASSEMBLED_TEXT": text})
+            left = sorted(set(PLACEHOLDER_RE.findall(page)))
+            if left:
+                errors.append(f"{label}: unfilled placeholders {left}")
+            outputs[path] = page
+    return outputs, errors
 
 
 def index_table(rows):

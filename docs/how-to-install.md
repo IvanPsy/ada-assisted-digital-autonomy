@@ -11,7 +11,7 @@ Before you start: fill in the [profile sheet](../profile/profile-sheet.md), chec
 Create a space for yourself where the [co-pilot instructions](../channels/adult/adult-copilot.md) live permanently.
 
 - **ChatGPT:** create a *Project*, open its settings, paste the co-pilot block into the project instructions, and add the repository files as project files if the option is available.
-- **Gemini:** create a *Gem* for yourself, paste the co-pilot block into its instructions, and add the files as knowledge if available.
+- **Gemini, work or school account:** create a *Gem* for yourself, paste the co-pilot block into its instructions, and add the files as knowledge if available. Personal accounts no longer have Gems (see [what changed](platform-compatibility.md#gemini-gems-are-going-away)): use one of the other two.
 - **Claude:** create a *Project*, paste the co-pilot block into the project instructions, and upload the repository files as project knowledge.
 
 ## Student channel (for the learner's assistant)
@@ -22,7 +22,7 @@ Create a space for yourself where the [co-pilot instructions](../channels/adult/
 
 ### Option A: Gemini with a school account
 
-Often the best option: the school controls access and data stays within its perimeter.
+Often the best option: the school controls access and data stays within its perimeter. It needs a **school** account: with a personal Gemini account the student channel is not recommended for now. Google plans to replace Gems on school accounts in June 2027 ([what changed](platform-compatibility.md#gemini-gems-are-going-away)).
 
 1. Sign in with the learner's **school** account.
 2. Create a *Gem*. Give it a stable name (for example "Study with me"); for learners who need predictability, keep the name once chosen.

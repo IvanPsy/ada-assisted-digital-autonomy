@@ -18,7 +18,7 @@ Bis 18 verlangt ChatGPT die Einwilligung der Eltern. **Ab 18 entscheidet Ihr Kin
 |---|---|
 | ChatGPT kostenlos oder Go, *Personalisierung* → *Benutzerdefinierte Anweisungen* (Feld mit 1.500 Zeichen) | **Kurz** |
 | ChatGPT mit Abo, dasselbe Feld (5.000 Zeichen) | **Voll** |
-| Ein *Projekt* in ChatGPT, ein *Gem* in Gemini | **Voll** |
+| Ein *Projekt* in ChatGPT, ein *Gem* in Gemini mit Schulkonto | **Voll** |
 
 In der kurzen Version fehlen die Beispiele, die die Regeln 2 und 3 zuverlässiger machen, und fast die ganze Zusammenfassung am Ende. Wenn möglich, nehmen Sie die volle.
 

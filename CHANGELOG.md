@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **New home page**, centred on ADA's question (who decides what matters, and why) and on how the answer changes for ADHD, dyslexia and autism. The two-channel diagram and the six steps moved to `docs/tailored-setup.md`, the list of folders to `CONTRIBUTING.md`.
+- **New pages on ADA and neurodivergence** (`docs/neurodivergence/`): the reasons behind ADA's choices for ADHD, dyslexia and autism, what research supports and what is still a hypothesis.
+- **Ready-to-wear texts with the planning module** already assembled, in English, for the United Kingdom and Ireland. Not yet tested. `tools/ready_to_wear.py` builds and checks them.
+- **Gemini instructions corrected** in all five languages: Google removed Gems from adults' personal accounts on 17 December 2026. Gems remain only for school accounts, until June 2027; for personal accounts the guides now point to a ChatGPT Project.
+- Planning module: the 🔀 summary line now reads "the student / together / the assistant", because "me" and "you" could be read either way round.
 - Ready-to-wear versions now split **language** from **country**: one translation per language in `_languages/`, local facts (helplines, emergency number, consent age, school names, with sources and dates) in `<country>/_country.md`, files to paste generated in `<country>/<lang>/`. Parents choose the country they live in, not the language they speak; a family speaking one language in another country is one block in that country's file. The Italian version moved from `it/` to `italy/it/`, with the same paste-ready blocks.
 - New ready-to-wear versions: **Germany and Austria (German), France (French), Spain (Spanish)**, translated from the Italian, with local facts checked on official sources in November 2026.
 - English ready-to-wear versions (British English) for the **United Kingdom** (one file for all four nations: same helplines and consent age; age bands instead of school years, which differ) and **Ireland**.

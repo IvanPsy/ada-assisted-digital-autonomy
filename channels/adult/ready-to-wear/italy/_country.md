@@ -47,8 +47,8 @@ Local facts used to fill the ready-to-wear texts for families living in Italy. W
       "HELPLINES": "Telefono Azzurro, al 19696 (gratuito, giorno e notte)",
       "HELPLINES_SHORT": "il 19696 (Telefono Azzurro)",
       "ADULTS_SHORT": "un genitore o un adulto di cui mi fido",
-      "PLATFORM_NOTE": "ChatGPT e Gemini sono possibili. Fino ai 18 anni ChatGPT chiede il consenso dei genitori. Se la scuola mette a disposizione Gemini sull'account scolastico, spesso è l'opzione più protetta.",
-      "WHERE": "ChatGPT (con il consenso dei genitori) o Gemini"
+      "PLATFORM_NOTE": "Sono possibili ChatGPT e Gemini su account scolastico; con un account personale di Gemini questo testo per ora non è consigliato (la guida spiega perché). Fino ai 18 anni ChatGPT chiede il consenso dei genitori. Se la scuola mette a disposizione Gemini sull'account scolastico, spesso è l'opzione più protetta.",
+      "WHERE": "ChatGPT (con il consenso dei genitori) o Gemini su account scolastico"
     },
     "17-19": {
       "TITLE": "17-19 anni (fine delle superiori)",
@@ -59,7 +59,7 @@ Local facts used to fill the ready-to-wear texts for families living in Italy. W
       "HELPLINES_SHORT": "il 19696 (fino a 18 anni) o il 02 2327 2327 (Telefono Amico)",
       "ADULTS_SHORT": "un adulto di cui mi fido",
       "PLATFORM_NOTE": "Fino ai 18 anni ChatGPT chiede il consenso dei genitori. **Dai 18 anni la scelta è sua**: questo testo glielo potete proporre, non installare al posto suo. Dai 18 anni può usarlo anche in un progetto di Claude.",
-      "WHERE": "ChatGPT (con il consenso dei genitori fino ai 18 anni) o Gemini; dai 18 anni anche Claude, e la scelta è sua"
+      "WHERE": "ChatGPT (con il consenso dei genitori fino ai 18 anni) o Gemini su account scolastico; dai 18 anni anche Claude, e la scelta è sua"
     }
   }
 }

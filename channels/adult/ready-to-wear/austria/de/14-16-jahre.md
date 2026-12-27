@@ -8,7 +8,7 @@
 
 Lesen Sie vor dem Einfügen die [Anleitung für Eltern](README.md): Das dauert fünf Minuten, und darin stehen die drei Tests, die Sie machen sollten, bevor Sie den Assistenten Ihrem Kind übergeben.
 
-ChatGPT und Gemini sind möglich. Bis 18 verlangt ChatGPT die Einwilligung der Eltern. Wenn die Schule Gemini über das Schulkonto anbietet, ist das oft die besser geschützte Möglichkeit.
+Möglich sind ChatGPT und Gemini mit Schulkonto; mit einem privaten Gemini-Konto ist dieser Text zurzeit nicht empfohlen (der Leitfaden erklärt, warum). Bis 18 verlangt ChatGPT die Einwilligung der Eltern. Wenn die Schule Gemini über das Schulkonto anbietet, ist das oft die besser geschützte Möglichkeit.
 
 **Nur eine Zeile ist zu ergänzen**, die erste: „Mir fällt schwer: [hier eintragen]“. Ersetzen Sie `[hier eintragen]` durch einen kurzen Satz, wenn möglich zusammen mit Ihrem Kind und in seinen Worten, darüber, was beim Lernen schwerfällt. Zum Beispiel: „lange Texte lesen, ich verliere den Faden“, „mit den Hausaufgaben anfangen und mich organisieren“, „schriftliche Aufgabenstellungen verstehen“. Eine Diagnose braucht es nicht, und besser keine hineinschreiben. Wenn Sie nicht wissen, was Sie schreiben sollen, löschen Sie die Zeile: Der Rest funktioniert trotzdem.
 
@@ -18,7 +18,7 @@ ChatGPT und Gemini sind möglich. Bis 18 verlangt ChatGPT die Einwilligung der E
 |---|---|
 | ChatGPT kostenlos oder Go, *Personalisierung* → *Benutzerdefinierte Anweisungen* (Feld mit 1.500 Zeichen) | **Kurz** |
 | ChatGPT mit Abo, dasselbe Feld (5.000 Zeichen) | **Voll** |
-| Ein *Projekt* in ChatGPT, ein *Gem* in Gemini | **Voll** |
+| Ein *Projekt* in ChatGPT, ein *Gem* in Gemini mit Schulkonto | **Voll** |
 
 In der kurzen Version fehlen die Beispiele, die die Regeln 2 und 3 zuverlässiger machen, und fast die ganze Zusammenfassung am Ende. Wenn möglich, nehmen Sie die volle.
 

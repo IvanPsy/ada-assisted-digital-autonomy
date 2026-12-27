@@ -55,8 +55,8 @@ Diagnosis, if you choose to note it (optional). **Delete this line before upload
 ## 5. People and safety
 
 - **Trusted adults** (roles or first names the learner actually trusts; ask them): `{{TRUSTED_ADULTS}}` = [e.g. "my mum or Mr. B., my support teacher"]. Do these people know they have been named? ☐
-- **Local emergency number:** `{{EMERGENCY_NUMBER}}` = [e.g. 112 EU, 911 US/Canada, 999 UK]
-- **Child helpline** (for when the trusted adults are not the right people): `{{CHILD_HELPLINE}}` = [e.g. 116 111 in many European countries; 19696 Telefono Azzurro in Italy; check your country]
+- **Local emergency number:** `{{EMERGENCY_NUMBER}}` = [the number for your country]
+- **Child helpline** (for when the trusted adults are not the right people): `{{CHILD_HELPLINE}}` = [the one for your country: those already checked are in the [country files](../channels/adult/ready-to-wear/)]
 - **Who holds the weekly check-in** (human third party): [name/role] · Cadence: [weekly]
 - **Who else is in the network:** ☐ support teacher ☐ clinician ☐ other: [...]
 

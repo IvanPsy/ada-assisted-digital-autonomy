@@ -51,8 +51,8 @@ Choices made here: the 119 is for children in danger, the 3114 for suicidal thou
       "HELPLINES": "le 119 (Allô Enfance en Danger, gratuit, jour et nuit), ou le 3114 (prévention du suicide, gratuit, jour et nuit)",
       "HELPLINES_SHORT": "le 119 ou le 3114",
       "ADULTS_SHORT": "un parent ou un adulte de confiance",
-      "WHERE": "ChatGPT (avec le consentement des parents) ou Gemini",
-      "PLATFORM_NOTE": "ChatGPT et Gemini sont possibles. Jusqu'à 18 ans, ChatGPT demande le consentement des parents, et en France, en dessous de 15 ans, ce consentement est de toute façon nécessaire pour les services en ligne. Si l'établissement propose Gemini sur le compte scolaire, c'est souvent l'option la plus protégée."
+      "WHERE": "ChatGPT (avec le consentement des parents) ou Gemini sur un compte scolaire",
+      "PLATFORM_NOTE": "ChatGPT et Gemini sur un compte scolaire sont possibles ; avec un compte Gemini personnel, ce texte est déconseillé pour l'instant (le guide explique pourquoi). Jusqu'à 18 ans, ChatGPT demande le consentement des parents, et en France, en dessous de 15 ans, ce consentement est de toute façon nécessaire pour les services en ligne. Si l'établissement propose Gemini sur le compte scolaire, c'est souvent l'option la plus protégée."
     },
     "17-19": {
       "TITLE": "17-19 ans (lycée)",
@@ -62,7 +62,7 @@ Choices made here: the 119 is for children in danger, the 3114 for suicidal thou
       "HELPLINES": "le 119 (Allô Enfance en Danger, jusqu'à 18 ans, jour et nuit), ou le 3114 (prévention du suicide, gratuit, jour et nuit)",
       "HELPLINES_SHORT": "le 119 (jusqu'à 18 ans) ou le 3114",
       "ADULTS_SHORT": "un adulte de confiance",
-      "WHERE": "ChatGPT (avec le consentement des parents jusqu'à 18 ans) ou Gemini ; à partir de 18 ans aussi Claude, et le choix appartient à votre enfant",
+      "WHERE": "ChatGPT (avec le consentement des parents jusqu'à 18 ans) ou Gemini sur un compte scolaire ; à partir de 18 ans aussi Claude, et le choix appartient à votre enfant",
       "PLATFORM_NOTE": "Jusqu'à 18 ans, ChatGPT demande le consentement des parents. **À partir de 18 ans, c'est votre enfant qui choisit** : vous pouvez lui proposer ce texte, pas l'installer à sa place. À partir de 18 ans, il peut aussi l'utiliser dans un projet Claude."
     }
   }

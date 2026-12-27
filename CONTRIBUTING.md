@@ -18,6 +18,19 @@ You do not need to be a developer. Most contributions here are text: a scenario,
 
 Neurodivergent people, including young adults who grew up with these tools; support teachers and special educators; speech and language therapists, psychologists, child neuropsychiatrists; researchers in HCI, learning sciences and disability studies; parents. If you are neurodivergent and want to review modules that concern you, say so in an issue: that review carries weight.
 
+## What is in each folder
+
+| Folder | What it contains |
+|---|---|
+| [`core/`](core/) | The rules every configuration shares |
+| [`channels/adult/`](channels/adult/) | The co-pilot for adults, its templates and the [ready-to-wear versions](channels/adult/ready-to-wear/) by country |
+| [`channels/student/`](channels/student/) | The modules, one per functional need |
+| [`profile/`](profile/) | The sheet describing what a learner needs, plus a fictional example |
+| [`tests/`](tests/) | Conversation scenarios with expected behavior |
+| [`docs/`](docs/) | Concepts, [ADA and neurodivergence](docs/neurodivergence/README.md), tailored setup, installation, platform compatibility, the study agreement |
+
+The pages in [`docs/neurodivergence/`](docs/neurodivergence/README.md) explain **why ADA makes certain choices**, and how they change from one neurodivergence to another. They are not guides to a condition and not advice for parents. They contain no rules of their own, which belong in modules, and no helplines or national rules, which belong in the [country files](channels/adult/ready-to-wear/).
+
 ## Rules for any change
 
 - **Consistency with [docs/concepts.md](docs/concepts.md).** In particular: epistemic ownership as the pivot, the two signatures of support, connect don't substitute, no retention mechanics. Changes that alter these principles are proposals to change the framework itself: open an issue for discussion first.

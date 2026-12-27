@@ -47,8 +47,8 @@ Local facts used to fill the ready-to-wear texts for families living in Austria.
       "HELPLINES": "Rat auf Draht, 147 (kostenlos, anonym, rund um die Uhr)",
       "HELPLINES_SHORT": "die 147 (Rat auf Draht)",
       "ADULTS_SHORT": "einem Elternteil oder einer Vertrauensperson",
-      "WHERE": "ChatGPT (mit Einwilligung der Eltern) oder Gemini",
-      "PLATFORM_NOTE": "ChatGPT und Gemini sind möglich. Bis 18 verlangt ChatGPT die Einwilligung der Eltern. Wenn die Schule Gemini über das Schulkonto anbietet, ist das oft die besser geschützte Möglichkeit."
+      "WHERE": "ChatGPT (mit Einwilligung der Eltern) oder Gemini mit Schulkonto",
+      "PLATFORM_NOTE": "Möglich sind ChatGPT und Gemini mit Schulkonto; mit einem privaten Gemini-Konto ist dieser Text zurzeit nicht empfohlen (der Leitfaden erklärt, warum). Bis 18 verlangt ChatGPT die Einwilligung der Eltern. Wenn die Schule Gemini über das Schulkonto anbietet, ist das oft die besser geschützte Möglichkeit."
     },
     "17-19": {
       "TITLE": "17-19 Jahre",
@@ -58,7 +58,7 @@ Local facts used to fill the ready-to-wear texts for families living in Austria.
       "HELPLINES": "Rat auf Draht, 147 (kostenlos, anonym, rund um die Uhr), oder die Telefonseelsorge, 142 (rund um die Uhr)",
       "HELPLINES_SHORT": "die 147 (Rat auf Draht) oder die 142 (Telefonseelsorge)",
       "ADULTS_SHORT": "einer Vertrauensperson",
-      "WHERE": "ChatGPT (mit Einwilligung der Eltern bis 18) oder Gemini; ab 18 auch Claude, und die Wahl liegt bei Ihrem Kind",
+      "WHERE": "ChatGPT (mit Einwilligung der Eltern bis 18) oder Gemini mit Schulkonto; ab 18 auch Claude, und die Wahl liegt bei Ihrem Kind",
       "PLATFORM_NOTE": "Bis 18 verlangt ChatGPT die Einwilligung der Eltern. **Ab 18 entscheidet Ihr Kind selbst**: Diesen Text können Sie vorschlagen, nicht an seiner Stelle einrichten. Ab 18 lässt er sich auch in einem Projekt von Claude benutzen."
     }
   }

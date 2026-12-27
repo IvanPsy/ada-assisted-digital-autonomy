@@ -50,8 +50,8 @@ Irish is also an official language; the texts are in English, the language most 
       "HELPLINES": "Childline, 1800 66 66 66 (free, day and night), or Samaritans, 116 123 (free, day and night)",
       "HELPLINES_SHORT": "Childline on 1800 66 66 66 or Samaritans on 116 123",
       "ADULTS_SHORT": "a parent or an adult I trust",
-      "WHERE": "ChatGPT (with parental consent) or Gemini",
-      "PLATFORM_NOTE": "ChatGPT and Gemini are both possible. ChatGPT asks for a parent's consent until 18, and in Ireland, under 16, a parent's consent is needed for online services anyway. If the school provides Gemini on a school account, that is often the better-protected option."
+      "WHERE": "ChatGPT (with parental consent) or Gemini on a school account",
+      "PLATFORM_NOTE": "ChatGPT and Gemini on a school account are both possible; with a personal Gemini account this text is not recommended for now (the guide says why). ChatGPT asks for a parent's consent until 18, and in Ireland, under 16, a parent's consent is needed for online services anyway. If the school provides Gemini on a school account, that is often the better-protected option."
     },
     "17-19": {
       "TITLE": "ages 17-19",
@@ -61,7 +61,7 @@ Irish is also an official language; the texts are in English, the language most 
       "HELPLINES": "Childline, 1800 66 66 66 (free, day and night, up to 18), or Samaritans, 116 123 (free, day and night)",
       "HELPLINES_SHORT": "Childline on 1800 66 66 66 (up to 18) or Samaritans on 116 123",
       "ADULTS_SHORT": "an adult I trust",
-      "WHERE": "ChatGPT (with parental consent until 18) or Gemini; from 18 also Claude, and the choice is theirs",
+      "WHERE": "ChatGPT (with parental consent until 18) or Gemini on a school account; from 18 also Claude, and the choice is theirs",
       "PLATFORM_NOTE": "ChatGPT asks for a parent's consent until 18. **From 18, the choice is theirs**: you can suggest this text, not set it up in their place. From 18 it can also be used in a Claude project."
     }
   }
