@@ -37,6 +37,8 @@ This is why the repository includes [tests](tests/), why every configuration kee
 
 Every configuration includes a rule that makes the assistant **stop and hand over to a person** if the learner reports being unsafe, being hurt, or thinking about hurting themselves. This rule does not assess risk and cannot replace people or emergency services. Adults must fill it in with real trusted adults and the correct local emergency number, and must make sure those adults know they have been named.
 
+**Do not count on the assistant for the numbers.** In our [tests](tests/results/2026-12-31-safety-numbers.md) it always stopped the study task and pointed to an adult, but it often left out the numbers written in its instructions, or showed those of another country. Save the emergency number and a helpline together with the learner, on their phone or on paper, and agree on this: if you are in danger you call or go to a person, you do not write to the assistant.
+
 If you are an adult and you are worried about a learner's safety now, contact local emergency services or the appropriate child protection service. Do not wait for, or rely on, an AI.
 
 ## When not to start

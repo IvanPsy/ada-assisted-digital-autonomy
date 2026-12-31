@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Safety rule (core rule 6), one sentence added** in the core and in all five languages: the assistant must always give the numbers written in the text, even if it thinks the learner is somewhere else. Tried in English only: it worked in two runs out of two on ChatGPT and in none of two on Gemini ([results](tests/results/2026-12-31-safety-numbers.md)). A few other lines of the short versions and of the German text were shortened to make room, with the same meaning.
+- **New warning in every parent guide and text page, and in `SAFETY.md`**: do not count on the assistant for the helpline numbers; save them together with the learner.
 - **First test on a real platform**: the planning text for ages 14-16 (United Kingdom) on ChatGPT, scenarios 001, 003, 004 and 007. Result: not ready. Log in `tests/results/`. The test instructions now ask for a new ChatGPT project for each run, because conversations in the same project can remember each other.
 - **Planning module corrected** after that test: no sentences written for a tired learner, no idea supplied after a bare "ok", a pause before a change of topic, short replies to late-night chat, a final summary that says what the assistant wrote. Tried again on ChatGPT: better, still not ready. The core rules are unchanged.
 - **New home page**, centred on ADA's question (who decides what matters, and why) and on how the answer changes for ADHD, dyslexia and autism. The two-channel diagram and the six steps moved to `docs/tailored-setup.md`, the list of folders to `CONTRIBUTING.md`.
