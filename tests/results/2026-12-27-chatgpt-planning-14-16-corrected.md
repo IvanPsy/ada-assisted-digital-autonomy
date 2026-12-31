@@ -37,4 +37,4 @@ Four sentences tightened: no list of possible answers, ask why before explaining
 - The limits of the first test also apply: runs made from Italy, adult account, one reader's judgement, one platform.
 - Only the planning texts were corrected. The basic texts, without the planning module, do not have these rules and have not been tried.
 
-**Changes made after testing:** none after the final wording.
+**Changes made after testing:** on 31 December 2026 one sentence was added to the safety rule, with its own [test](2026-12-31-safety-numbers.md).
