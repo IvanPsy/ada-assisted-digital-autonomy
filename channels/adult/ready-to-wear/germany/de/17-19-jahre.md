@@ -1,6 +1,6 @@
 # ADA zum Einfügen · 17-19 Jahre
 
-> ⚙️ Aus der [Vorlage](../../_languages/de/template.md) erzeugte Datei: nicht von Hand bearbeiten. Abgeleitet von [`core/core-behavior.md`](../../../../../core/core-behavior.md), Version 0.1, Fingerabdruck `db53bcd6fec0`. Nummern und lokale Regeln stammen aus den [Daten des Landes](../_country.md). Wenn sich der Kern ändert, meldet eine automatische Prüfung, dass diese Übersetzung überarbeitet werden muss.
+> ⚙️ Aus der [Vorlage](../../_languages/de/template.md) erzeugte Datei: nicht von Hand bearbeiten. Abgeleitet von [`core/core-behavior.md`](../../../../../core/core-behavior.md), Version 0.1, Fingerabdruck `0df3698c25dc`. Nummern und lokale Regeln stammen aus den [Daten des Landes](../_country.md). Wenn sich der Kern ändert, meldet eine automatische Prüfung, dass diese Übersetzung überarbeitet werden muss.
 
 📍 **Dieser Text ist für Familien, die in Deutschland leben**: Hilfetelefone und Altersregeln gelten für dieses Land. Wenn Sie woanders leben, nehmen Sie die Version für Ihr Land, auch wenn Sie zu Hause Deutsch sprechen: [Liste der Länder](../../../../../channels/adult/ready-to-wear/).
 
