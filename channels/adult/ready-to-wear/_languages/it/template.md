@@ -2,7 +2,7 @@
 language: it
 language-name: Italiano
 core-version: 0.1
-core-fingerprint: db53bcd6fec0
+core-fingerprint: 0df3698c25dc
 fill-line: [scrivi qui]
 fill-reserve: 100
 -->

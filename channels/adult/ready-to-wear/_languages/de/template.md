@@ -2,7 +2,7 @@
 language: de
 language-name: Deutsch
 core-version: 0.1
-core-fingerprint: db53bcd6fec0
+core-fingerprint: 0df3698c25dc
 fill-line: [hier eintragen]
 fill-reserve: 100
 -->

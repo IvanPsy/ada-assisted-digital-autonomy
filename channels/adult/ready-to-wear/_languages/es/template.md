@@ -2,7 +2,7 @@
 language: es
 language-name: Español
 core-version: 0.1
-core-fingerprint: db53bcd6fec0
+core-fingerprint: 0df3698c25dc
 fill-line: [escribe aquí]
 fill-reserve: 100
 -->
