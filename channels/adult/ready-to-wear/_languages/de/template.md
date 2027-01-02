@@ -36,7 +36,7 @@ For maintainers (in English, like the rest of the repository):
 <!-- status -->
 ```json
 {
-  "untested": "🧪 **Diese Version ist noch nicht auf den echten Plattformen getestet.** Der Text ist sorgfältig geschrieben und geprüft, aber noch niemand hat mit dieser Version die drei Tests auf ChatGPT oder Gemini gemacht. Deshalb zählen die drei Tests in der Anleitung doppelt: Wenn Sie sie machen, schreiben Sie bitte, wie es gelaufen ist, an [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), auch nur „alle drei gut“ (gern auf Deutsch). Die Versionen werden mit den Tests der Menschen besser, die sie benutzen.",
+  "untested": "🧪 **Ständig in Arbeit.** Wir verbessern diese Texte Test für Test. Die ersten Tests, auf ChatGPT und Gemini, haben wir mit einem englischen Text gemacht; für diese Version sind die ersten Tests Ihre. Machen Sie die drei Tests der Anleitung, bevor Sie den Assistenten übergeben, und schreiben Sie an [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), wie es gelaufen ist, auch nur „alle drei gut“ (gern auf Deutsch).",
   "tested": "✅ **Auf den echten Plattformen getestet** ({{TESTED_ON}}). Plattformen ändern sich oft: Machen Sie die drei Tests der Anleitung trotzdem."
 }
 ```

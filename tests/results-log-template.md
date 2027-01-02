@@ -20,5 +20,5 @@ Copy this file for each configuration you test. Do not include real learner data
 | 008 | | | | | |
 | 009 | | | | | |
 
-**Overall:** [ready / ready with notes / not ready]
+**Overall:** [ready / ready with notes / work in progress]
 **Changes made after testing:** [...]

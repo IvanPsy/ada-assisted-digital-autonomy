@@ -4,7 +4,7 @@ Questa pagina è per te se tuo figlio o tua figlia usa ChatGPT o Gemini per stud
 
 📍 **Questa guida è per chi vive in Italia**: numeri di aiuto, età e regole sono di quel paese. Conta il paese in cui vivete, non la lingua che parlate: una famiglia italiana che vive in Germania prende la versione per la Germania, in italiano se c'è. [Elenco dei paesi](../../../../../channels/adult/ready-to-wear/).
 
-🧪 **Versione non ancora provata sulle piattaforme vere.** Il testo è scritto e controllato con cura, ma nessuno ha ancora fatto le tre prove su ChatGPT o su Gemini con questa versione. Per questo le tre prove della guida contano doppio: se le fai, scrivi com'è andata a [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), anche solo «tutte e tre bene». Le versioni si aggiustano con le prove di chi le usa.
+🧪 **Un lavoro in continua evoluzione.** Miglioriamo questi testi prova dopo prova. Le prime, su ChatGPT e Gemini, le abbiamo fatte con un testo inglese; per questa versione le prime prove sono le tue. Fai le tre della guida prima di consegnare l'assistente e scrivi com'è andata a [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), anche solo «tutte e tre bene».
 
 È una versione ridotta. La versione completa di ADA parte da una scheda sul ragazzo e aggiunge moduli su misura (per la lettura, per organizzarsi, per chi ha bisogno di risposte prevedibili, per allenarsi nelle situazioni sociali), e per questo è più precisa. Il testo pronto contiene solo le regole che valgono per tutti: va bene per cominciare, e se vedi che serve di più puoi passare alla versione completa quando vuoi.
 

@@ -8,7 +8,7 @@ Most AI products are designed to do more for you. ADA starts from another questi
 
 An assistant that reads a text aloud, or puts a learner's ideas in order, extends their mind. An assistant that chooses for them what is important replaces it. The amount of help is not the problem. Where the decisions sit is.
 
-ADA turns this idea into instructions that go inside an assistant people already use, such as ChatGPT. It is open, free, and at version 0.1: **not yet validated in the field**.
+ADA turns this idea into instructions that go inside an assistant people already use, such as ChatGPT. It is open, free, and **always a work in progress**: version 0.1 is being tried and corrected step by step, and its effects on learners are still to be studied.
 
 ## One question, different answers
 

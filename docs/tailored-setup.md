@@ -4,7 +4,7 @@ For parents, teachers and professionals who want instructions built around one l
 
 If you only want something to paste, use the [ready-to-wear versions](../channels/adult/ready-to-wear/).
 
-> ADA is an early version, not yet validated in the field. Read the [safety notes](../SAFETY.md) first, and check the [platform rules](platform-compatibility.md): not every assistant allows minors.
+> ADA is always a work in progress: this is an early version, and its effects on learners are still to be studied. Read the [safety notes](../SAFETY.md) first, and check the [platform rules](platform-compatibility.md): not every assistant allows minors.
 
 ## How the pieces fit together
 

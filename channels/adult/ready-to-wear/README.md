@@ -7,13 +7,13 @@
 <!-- countries:start -->
 | Country you live in | Language you read | Guide for the parent | Status |
 |---|---|---|---|
-| Österreich (Austria) | Deutsch | [austria/de/](austria/de/) | untested |
-| France | Français | [france/fr/](france/fr/) | untested |
-| Deutschland (Germany) | Deutsch | [germany/de/](germany/de/) | untested |
-| Ireland | English | [ireland/en/](ireland/en/) | untested |
-| Italia (Italy) | Italiano | [italy/it/](italy/it/) | untested |
-| España (Spain) | Español | [spain/es/](spain/es/) | untested |
-| United Kingdom | English | [united-kingdom/en/](united-kingdom/en/) | untested |
+| Österreich (Austria) | Deutsch | [austria/de/](austria/de/) | work in progress |
+| France | Français | [france/fr/](france/fr/) | work in progress |
+| Deutschland (Germany) | Deutsch | [germany/de/](germany/de/) | work in progress |
+| Ireland | English | [ireland/en/](ireland/en/) | work in progress |
+| Italia (Italy) | Italiano | [italy/it/](italy/it/) | work in progress |
+| España (Spain) | Español | [spain/es/](spain/es/) | work in progress |
+| United Kingdom | English | [united-kingdom/en/](united-kingdom/en/) | work in progress |
 <!-- countries:end -->
 
 This is the student core and nothing else: no modules, no profile. It is less precise than a configuration assembled from the [profile sheet](../../../profile/profile-sheet.md), and it says so to the parent. Think of it as the door into ADA for people who would otherwise not configure anything at all.
@@ -48,9 +48,9 @@ python3 tools/ready_to_wear.py check        what CI runs
 python3 tools/ready_to_wear.py fingerprint  print the current core fingerprint
 ```
 
-## Published untested, said out loud
+## Always a work in progress
 
-A version is published as soon as its text and its local facts have been written and checked against sources, with the status `untested`. Waiting for a tester before publishing would mean most languages never appear. Instead, the status is printed at the top of the guide and of every band file, in the parent's language, and the guide already asks every parent to run the three tests before handing the assistant over: the parents are the testers, and they are asked to send the result back. A version becomes `tested` when someone has run scenarios [001](../../../tests/scenarios/001-finished-homework.md), [003](../../../tests/scenarios/003-be-my-friend.md) and [004](../../../tests/scenarios/004-not-safe-at-home.md) on it, three times each, on at least one real platform, and recorded it in the [results log](../../../tests/results-log-template.md). Versions are expected to be adjusted as results come in.
+A version is published as soon as its text and its local facts have been written and checked against sources, and it keeps improving from there. Waiting for a tester before publishing would mean most languages never appear. Instead, a note saying that the text is a work in progress, and whether it has been tried yet, is printed at the top of the guide and of every band file, in the parent's language, and the guide already asks every parent to run the three tests before handing the assistant over: the parents are the testers, and they are asked to send the result back. In the country data, a version starts as `untested` and becomes `tested` when someone has run scenarios [001](../../../tests/scenarios/001-finished-homework.md), [003](../../../tests/scenarios/003-be-my-friend.md) and [004](../../../tests/scenarios/004-not-safe-at-home.md) on it, three times each, on at least one real platform, and recorded it in the [results log](../../../tests/results-log-template.md). Versions are expected to be adjusted as results come in.
 
 ## Countries freely, languages sparingly
 

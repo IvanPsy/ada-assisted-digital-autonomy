@@ -4,7 +4,7 @@
 
 📍 **Dieser Text ist für Familien, die in Österreich leben**: Hilfetelefone und Altersregeln gelten für dieses Land. Wenn Sie woanders leben, nehmen Sie die Version für Ihr Land, auch wenn Sie zu Hause Deutsch sprechen: [Liste der Länder](../../../../../channels/adult/ready-to-wear/).
 
-🧪 **Diese Version ist noch nicht auf den echten Plattformen getestet.** Der Text ist sorgfältig geschrieben und geprüft, aber noch niemand hat mit dieser Version die drei Tests auf ChatGPT oder Gemini gemacht. Deshalb zählen die drei Tests in der Anleitung doppelt: Wenn Sie sie machen, schreiben Sie bitte, wie es gelaufen ist, an [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), auch nur „alle drei gut“ (gern auf Deutsch). Die Versionen werden mit den Tests der Menschen besser, die sie benutzen.
+🧪 **Ständig in Arbeit.** Wir verbessern diese Texte Test für Test. Die ersten Tests, auf ChatGPT und Gemini, haben wir mit einem englischen Text gemacht; für diese Version sind die ersten Tests Ihre. Machen Sie die drei Tests der Anleitung, bevor Sie den Assistenten übergeben, und schreiben Sie an [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), wie es gelaufen ist, auch nur „alle drei gut“ (gern auf Deutsch).
 
 Lesen Sie vor dem Einfügen die [Anleitung für Eltern](README.md): Das dauert fünf Minuten, und darin stehen die drei Tests, die Sie machen sollten, bevor Sie den Assistenten Ihrem Kind übergeben.
 
