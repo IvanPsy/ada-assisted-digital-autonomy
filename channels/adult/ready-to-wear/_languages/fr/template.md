@@ -36,7 +36,7 @@ For maintainers (in English, like the rest of the repository):
 <!-- status -->
 ```json
 {
-  "untested": "🧪 **Cette version n'a pas encore été testée sur les vraies plateformes.** Le texte a été écrit et vérifié avec soin, mais personne n'a encore fait les trois tests sur ChatGPT ou Gemini avec cette version. C'est pourquoi les trois tests du guide comptent double : si vous les faites, écrivez comment ça s'est passé à [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), même juste « les trois vont bien » (en français, c'est très bien). Les versions s'améliorent grâce aux tests de celles et ceux qui les utilisent.",
+  "untested": "🧪 **Un travail en évolution constante.** Nous améliorons ces textes test après test. Les premiers, sur ChatGPT et Gemini, ont été faits avec un texte anglais ; pour cette version, les premiers tests sont les vôtres. Faites les trois tests du guide avant de confier l'assistant à votre enfant et écrivez comment ça s'est passé à [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), même juste « les trois vont bien » (en français, c'est très bien).",
   "tested": "✅ **Testée sur les vraies plateformes** ({{TESTED_ON}}). Les plateformes changent souvent : faites quand même les trois tests du guide."
 }
 ```

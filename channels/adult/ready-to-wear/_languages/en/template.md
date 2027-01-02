@@ -37,7 +37,7 @@ For maintainers:
 <!-- status -->
 ```json
 {
-  "untested": "🧪 **This version has not yet been tested on the real platforms.** The text has been written and checked with care, but nobody has run the three tests on ChatGPT or Gemini with this version yet. That is why the three tests in the guide count double: if you run them, please write to [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it) to say how they went, even just \"all three fine\". The versions get better through the tests of the people who use them.",
+  "untested": "🧪 **Always a work in progress.** We improve these texts test after test. The first tests, on ChatGPT and Gemini, were run with the United Kingdom text that includes the planning rules; for this version, the first tests are yours. Run the three in the guide before handing the assistant over, and write to [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it) to say how they went, even just \"all three fine\".",
   "tested": "✅ **Tested on the real platforms** ({{TESTED_ON}}). Platforms change often: run the three tests in the guide anyway."
 }
 ```

@@ -7,7 +7,7 @@
 | **Typical risk** | Two, and they reinforce each other. (1) The chatbot becomes the only one the learner asks, because it is easier than people, so the skill never reaches the people it was meant for. (2) The chatbot fills the gaps in the learner's notes with plausible content the learner cannot check. |
 | **Often relevant for** | Learners who find it hard to ask people for help: some learners on the autism spectrum, learners with intellectual disability, learners with social anxiety, or learners who have simply learned to stay silent. Choose it for the need, not the label. |
 | **Human third party** | **Required.** The module is built around a question that ends up with a person. Without someone to receive it, do not install it. |
-| **Version** | 0.1, derived from an activity designed in Italian upper secondary support teaching (September 2026). **Not yet tried with a learner.** |
+| **Version** | 0.1, derived from an activity designed in Italian upper secondary support teaching (September 2026). **Work in progress**: the first trials with a learner are still to come. |
 
 The idea: the chatbot is a training ground for asking, because it does not judge and does not get tired. Asking people is the goal. The learner works on their own class notes in three moves, always in the same order, and ends every session by taking one question to a person.
 

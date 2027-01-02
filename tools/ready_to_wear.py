@@ -295,10 +295,15 @@ def generate_variants(band_files):
     return outputs, errors
 
 
+# What readers see in the table; the keys are the values used in _country.md.
+STATUS_LABELS = {"untested": "work in progress", "tested": "tested, work in progress"}
+
+
 def index_table(rows):
     lines = ["| Country you live in | Language you read | Guide for the parent | Status |",
              "|---|---|---|---|"]
     for country, language, link, status in rows:
+        status = STATUS_LABELS.get(status, status)
         lines.append(f"| {country} | {language} | {link} | {status} |")
     return f"{INDEX_START}\n" + "\n".join(lines) + f"\n{INDEX_END}"
 

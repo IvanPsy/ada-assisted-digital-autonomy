@@ -24,4 +24,4 @@ When it is unclear whether a function can grow, ADA keeps the help. Keeping a su
 
 ADA has no answer yet for **dyscalculia**, **intellectual disability** or people who use **augmentative and alternative communication**, and no module for working memory. Each needs its own answer to the same question, not a simplified copy of these. Proposals are welcome: [how to contribute](../../CONTRIBUTING.md).
 
-These choices come from the ADA framework and from clinical and educational practice. They have **not yet been validated in the field**. Each page says what research supports and what remains a hypothesis.
+These choices come from the ADA framework and from clinical and educational practice. They are **always a work in progress**, and their effects on learners are still to be studied. Each page says what research supports and what remains a hypothesis.

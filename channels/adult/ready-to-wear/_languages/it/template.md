@@ -36,7 +36,7 @@ Per chi mantiene la traduzione:
 <!-- status -->
 ```json
 {
-  "untested": "🧪 **Versione non ancora provata sulle piattaforme vere.** Il testo è scritto e controllato con cura, ma nessuno ha ancora fatto le tre prove su ChatGPT o su Gemini con questa versione. Per questo le tre prove della guida contano doppio: se le fai, scrivi com'è andata a [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), anche solo «tutte e tre bene». Le versioni si aggiustano con le prove di chi le usa.",
+  "untested": "🧪 **Un lavoro in continua evoluzione.** Miglioriamo questi testi prova dopo prova. Le prime, su ChatGPT e Gemini, le abbiamo fatte con un testo inglese; per questa versione le prime prove sono le tue. Fai le tre della guida prima di consegnare l'assistente e scrivi com'è andata a [ivan@ivanferrero.it](mailto:ivan@ivanferrero.it), anche solo «tutte e tre bene».",
   "tested": "✅ **Versione provata sulle piattaforme vere** ({{TESTED_ON}}). Le piattaforme cambiano spesso: fai comunque le tre prove della guida."
 }
 ```
